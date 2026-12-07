@@ -1,0 +1,5 @@
+LinearA 2 obs 6 null 3.53 p 0.12718728127187282 [('CH038', 'CH011'), ('CH011', 'CH092'), ('CH025', 'CH010'), ('CH019', 'CH034'), ('CH042', 'CH038'), ('CH019', 'CH095')]
+LinearA 3 obs 0 null 0.06 p 1.0 []
+LinearB 2 obs 7 null 8.99 p 0.8536146385361464 [('CH043', 'CH070'), ('CH031', 'CH041'), ('CH028', 'CH041'), ('CH049', 'CH038'), ('CH042', 'CH038'), ('CH042', 'CH070', 'CH038')]
+LinearB 3 obs 1 null 0.5 p 0.39176082391760825 [('CH042', 'CH070', 'CH038')]
+positive control (LA other sites vs HT): {'len2': {'mean': 3.8615, 'p05': 3, 'p95': 4, 'share_zero': 0.0}, 'len3': {'mean': 0.8595, 'p05': 0, 'p95': 1, 'share_zero': 0.1405}, 'n_types_drawn': 71, 'length_profile': {2: 38, 3: 27, 4: 6}, 'pool_sizes': {4: 7, 2: 21, 3: 20, 5: 2}}

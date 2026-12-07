@@ -4,9 +4,9 @@
  "tests": {
   "LinearA_len2": {
    "obs": 6,
-   "null_mean": 3.5274,
-   "null_max": 10,
-   "p": 0.1281743651269746,
+   "null_mean": 3.5302,
+   "null_max": 11,
+   "p": 0.12718728127187282,
    "matches": [
     "CH038-CH011 = AB57-AB41",
     "CH011-CH092 = AB41-AB26",
@@ -18,16 +18,16 @@
   },
   "LinearA_len3": {
    "obs": 0,
-   "null_mean": 0.0538,
+   "null_mean": 0.0626,
    "null_max": 2,
    "p": 1.0,
    "matches": []
   },
   "LinearB_len2": {
    "obs": 7,
-   "null_mean": 9.011,
-   "null_max": 17,
-   "p": 0.8620275944811038,
+   "null_mean": 8.9852,
+   "null_max": 18,
+   "p": 0.8536146385361464,
    "matches": [
     "CH043-CH070 = AB01-AB02",
     "CH031-CH041 = AB27-AB54",
@@ -40,9 +40,9 @@
   },
   "LinearB_len3": {
    "obs": 1,
-   "null_mean": 0.5058,
-   "null_max": 4,
-   "p": 0.3903219356128774,
+   "null_mean": 0.5016,
+   "null_max": 5,
+   "p": 0.39176082391760825,
    "matches": [
     "CH042-CH070-CH038 = AB08-AB02-AB57"
    ]
@@ -50,22 +50,22 @@
  },
  "positive_control_same_language": {
   "len2": {
-   "mean": 3.86,
+   "mean": 3.8615,
    "p05": 3,
    "p95": 4,
    "share_zero": 0.0
   },
   "len3": {
-   "mean": 0.8525,
+   "mean": 0.8595,
    "p05": 0,
    "p95": 1,
-   "share_zero": 0.1475
+   "share_zero": 0.1405
   },
   "n_types_drawn": 71,
   "length_profile": {
    "2": 38,
-   "4": 6,
-   "3": 27
+   "3": 27,
+   "4": 6
   },
   "pool_sizes": {
    "4": 7,
