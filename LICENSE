@@ -1,0 +1,3 @@
+Code: MIT (c) 2026 Frostbyrne, provided "as is".
+Data: data/ch_corpus.json and data/cretan_hieroglyphic_ch_la_correspondences.json derived from plasma-ai/kaphtor (CC BY 4.0 curation of CHIC, Olivier & Godart 1996; correspondences after Ferrara, Montecchi & Valerio 2022 and Davis 2024). Only the inscription and correspondence layers are used; kaphtor sign values and readings are not.
+data/lb_docs.json: DAMOS (CC BY-NC-SA). data/la_corpus.jsonl: lineara.xyz via linear-a-tested (CC0).

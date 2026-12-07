@@ -1,0 +1,62 @@
+{
+ "C": 20,
+ "NPERM": 100,
+ "DRAWS": 10,
+ "sizes": {
+  "CLAY": 430,
+  "SEAL": 217
+ },
+ "pairs": {
+  "SEAL vs CLAY": {
+   "cm": {
+    "jsd": 0.07243585338827414,
+    "z": 1.5343308342481068,
+    "p": 0.0891089108910891,
+    "tokens": [
+     217,
+     430
+    ]
+   },
+   "panel": {
+    "same-random (LB KN)": {
+     "z_median": -0.6991696825838422,
+     "z_min": -1.886879731598821,
+     "z_max": 0.2680426859222366
+    },
+    "LB KN vs PY (same language, other site)": {
+     "z_median": -0.8616624999502844,
+     "z_min": -2.1635624973140897,
+     "z_max": 0.1073970743792893
+    },
+    "LA tablets vs non-tablets (same language, other medium)": {
+     "z_median": 1.642821782986648,
+     "z_min": -0.013982589748664485,
+     "z_max": 3.433292253280553
+    },
+    "LA vs LB (different language, cognate script)": {
+     "z_median": 2.936995015484687,
+     "z_min": 1.4534414193761642,
+     "z_max": 4.168116088534473
+    },
+    "LB one series vs other LB (same language, narrow archive/genre)": {
+     "z_median": -0.1564317109714032,
+     "z_min": -1.0194340464216658,
+     "z_max": 0.9685805963082681,
+     "series": [
+      "KN X",
+      "KN As",
+      "KN V",
+      "PY An",
+      "PY Cn",
+      "PY Jn",
+      "PY Na",
+      "PY Ta",
+      "PY Un",
+      "PY Vn"
+     ]
+    }
+   }
+  }
+ },
+ "dedup": 1
+}

@@ -1,0 +1,77 @@
+{
+ "n_mapped_signs": 33,
+ "n_group_types_readable": 71,
+ "tests": {
+  "LinearA_len2": {
+   "obs": 6,
+   "null_mean": 3.5274,
+   "null_max": 10,
+   "p": 0.1281743651269746,
+   "matches": [
+    "CH038-CH011 = AB57-AB41",
+    "CH011-CH092 = AB41-AB26",
+    "CH025-CH010 = AB04-AB53",
+    "CH019-CH034 = AB31-AB59",
+    "CH042-CH038 = AB08-AB57",
+    "CH019-CH095 = AB31-AB60"
+   ]
+  },
+  "LinearA_len3": {
+   "obs": 0,
+   "null_mean": 0.0538,
+   "null_max": 2,
+   "p": 1.0,
+   "matches": []
+  },
+  "LinearB_len2": {
+   "obs": 7,
+   "null_mean": 9.011,
+   "null_max": 17,
+   "p": 0.8620275944811038,
+   "matches": [
+    "CH043-CH070 = AB01-AB02",
+    "CH031-CH041 = AB27-AB54",
+    "CH028-CH041 = AB38-AB54",
+    "CH049-CH038 = AB37-AB57",
+    "CH042-CH038 = AB08-AB57",
+    "CH042-CH070-CH038 = AB08-AB02-AB57",
+    "CH042-CH070 = AB08-AB02"
+   ]
+  },
+  "LinearB_len3": {
+   "obs": 1,
+   "null_mean": 0.5058,
+   "null_max": 4,
+   "p": 0.3903219356128774,
+   "matches": [
+    "CH042-CH070-CH038 = AB08-AB02-AB57"
+   ]
+  }
+ },
+ "positive_control_same_language": {
+  "len2": {
+   "mean": 3.86,
+   "p05": 3,
+   "p95": 4,
+   "share_zero": 0.0
+  },
+  "len3": {
+   "mean": 0.8525,
+   "p05": 0,
+   "p95": 1,
+   "share_zero": 0.1475
+  },
+  "n_types_drawn": 71,
+  "length_profile": {
+   "2": 38,
+   "4": 6,
+   "3": 27
+  },
+  "pool_sizes": {
+   "4": 7,
+   "2": 21,
+   "3": 20,
+   "5": 2
+  }
+ }
+}

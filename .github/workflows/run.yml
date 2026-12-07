@@ -1,0 +1,29 @@
+name: ch-tests
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        part: [h1, h2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: run
+        run: |
+          if [ "${{ matrix.part }}" = h1 ]; then
+            N_PERM=10000 python -I src/ch_tests.py > results/h1.log && POWER=1 python -I src/ch_tests.py >> results/h1.log
+          else
+            DEDUP=0 SHARED=1 NPERM=300 DRAWS=25 python -I src/unity_core.py > results/h2.log
+            DEDUP=1 SHARED=1 NPERM=300 DRAWS=25 python -I src/unity_core.py >> results/h2.log
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: res-${{ matrix.part }}
+          path: results/
