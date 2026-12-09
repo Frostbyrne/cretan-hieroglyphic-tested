@@ -1,5 +1,7 @@
 # Cretan Hieroglyphic, tested
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011801.svg)](https://doi.org/10.5281/zenodo.25011801)
+
 Cretan Hieroglyphic (CH; Middle Minoan Crete, c. 2000–1650 BCE) is undeciphered and related to Linear A. About 61 CH signs have Linear A counterparts (Ferrara, Montecchi & Valério 2022), and two questions remain open:
 1. Do CH sign groups, read through those counterparts, recur as Linear A words? FMV 2022 report "no shared sequences" of three or more signs, but without a chance model.
 2. Are seals and clay documents one script? Meissner & Salgarella (2024) raise this but do not test it.
